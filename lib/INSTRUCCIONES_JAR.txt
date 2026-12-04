@@ -1,0 +1,2 @@
+Coloca aquí el archivo mysql-connector-j-8.x.x.jar de MySQL.
+
